@@ -1,0 +1,5 @@
+:root {
+  --bg: #f7f5f0; --surface: #ffffff; --ink: #1d2521; --muted: #66706a;
+  --brand: #1f5f4a; --brand-ink: #ffffff; --line: #dcd8cf; --danger: #b3382c;
+  --radius: 6px;
+}
